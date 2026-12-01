@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GrievAI Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h2>GrievAI</h2>
+
+<a href="dashboard.html"><i class="fa-solid fa-house"></i> Dashboard</a>
+
+<a href="complaint.html"><i class="fa-solid fa-file-circle-plus"></i> New Complaint</a>
+
+<a href="analysis.html"><i class="fa-solid fa-robot"></i> AI Analysis</a>
+
+<a href="repeat.html"><i class="fa-solid fa-triangle-exclamation"></i> Repeat Alerts</a>
+
+<a href="analytics.html"><i class="fa-solid fa-chart-column"></i> Analytics</a>
+
+<a href="admin.html"><i class="fa-solid fa-user-shield"></i> Admin</a>
+
+</div>
+
+<div class="main-content">
+
+<h1>GrievAI Dashboard</h1>
+<div class="topbar">
+
+<div class="search-box">
+<input type="text" placeholder="🔍 Search complaints, ward, category...">
+</div>
+
+<div class="top-right">
+
+<button class="notify-btn">
+<i class="fa-solid fa-bell"></i>
+<span class="badge">3</span>
+</button>
+
+<div class="profile">
+
+<img src="https://ui-avatars.com/api/?name=Admin&background=2563eb&color=fff">
+
+<div>
+<h4>Admin</h4>
+<p>Super Admin</p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+<div class="cards">
+
+<div class="card">
+<i class="fa-solid fa-file-circle-plus"></i>
+<h2>120</h2>
+<p>Total Complaints</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-clock"></i>
+<h2>35</h2>
+<p>Pending</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-circle-check"></i>
+<h2>80</h2>
+<p>Resolved</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-triangle-exclamation"></i>
+<h2>5</h2>
+<p>Repeat Complaints</p>
+</div>
+
+</div>
+
+<div style="width:850px;margin:40px auto;">
+<canvas id="complaintChart"></canvas>
+</div>
+
+<button class="chatbot" onclick="toggleChat()">
+🤖
+</button>
+
+<div id="chatBox" class="chat-box">
+
+<h3>GrievAI Assistant</h3>
+
+<p>Hello! Ask anything about complaints.</p>
+
+<input type="text" id="userInput" placeholder="Type here...">
+
+<button onclick="replyAI()">Send</button>
+
+<p id="aiReply"></p>
+
+</div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="dashboard.js"></script>
+
+</body>
+</html>
